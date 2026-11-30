@@ -339,6 +339,10 @@
   /* Supporting habits (not part of the 14 Lancet factors): no share bar, soft label. */
   .kind { display: inline-block; padding: 0 8px; border-radius: var(--r-pill); background: var(--primary-soft); color: var(--primary-text); font-size: 0.778rem; font-weight: 700; }
   .factor p + p { margin-top: 0; }
+  /* Research graphs: white card so charts with white backgrounds read cleanly in dark mode too. */
+  .chart { margin: 4px 0; display: grid; gap: 8px; }
+  .chart img { display: block; width: 100%; max-width: 480px; height: auto; padding: 8px; background: #FFFFFF; border: 2px solid var(--border); border-radius: var(--r-md); }
+  .chart figcaption { color: var(--muted); font-size: 0.889rem; line-height: 1.5; max-width: 68ch; }
   .sublabel { margin-top: 20px; font-weight: 700; }
   .sublabel + .actions { margin-top: 6px; }
 
@@ -521,13 +525,19 @@
           <li class="factor">
             <div class="factor-head"><span class="factor-name">Sleep</span> <span class="kind">Supporting habit</span></div>
             <p><b>What we know:</b> During deep sleep, the brain moves new memories from short-term storage into long-term storage, a process called memory consolidation. As we age, the slow brain waves that create deep sleep become weaker, and this sleep decline is linked to memory decline later in life (Mander et al., 2017). Building healthy sleep habits in midlife, such as a regular bedtime and enough hours of sleep, can help support memory in the years ahead.</p>
-            <p><b>What&rsquo;s still uncertain:</b> The 2024 Lancet Commission concluded that sleep duration on its own is unlikely to be a direct risk factor for dementia, and whether treating sleep problems prevents dementia is still unclear (Livingston et al., 2024).</p>
+            <figure class="chart">
+              <img src="images/sleep-duration-cognition.png" width="632" height="554" loading="lazy" alt="Line graph of overall cognitive performance scores by sleep duration from 2 to 12 hours. Scores rise to a peak at about 6 to 7 hours, then fall steadily, with the lowest scores at 12 hours.">
+              <figcaption>Both too little and too much sleep are linked to poorer cognitive function, supporting our focus on healthy sleep habits (Qiu et al., 2024).</figcaption>
+            </figure>
             <p class="habit">Tracker habit: <b>Get 7 or more hours of sleep</b>.</p>
           </li>
           <li class="factor">
             <div class="factor-head"><span class="factor-name">Chronic stress</span> <span class="kind">Supporting habit</span></div>
             <p><b>What we know:</b> When stress lasts for a long time, the body keeps releasing stress hormones such as cortisol, which can enter the brain and affect regions involved in memory. Long-term stress in later life is linked to memory problems and a smaller hippocampus, the brain&rsquo;s key memory region (Lupien et al., 2009). Managing stress through exercise, social connection, or relaxation is therefore not just good for mood; it also helps protect memory as we age.</p>
-            <p><b>What&rsquo;s still uncertain:</b> Chronic stress is not one of the Commission&rsquo;s 14 factors, so its direct effect on dementia risk is less established.</p>
+            <figure class="chart">
+              <img src="images/allostatic-load-dementia.png" width="938" height="536" loading="lazy" alt="Line graph of the probability of dementia from age 30 to 100 for people with low and high allostatic load. Both lines rise with age, and the high allostatic load line stays above the low line, reaching about 0.63 versus 0.43 at age 100.">
+              <figcaption>Higher allostatic load (AL), or accumulated physical strain from long-term stress, is linked to a greater risk of dementia after stroke as people age (Aamodt et al., 2025).</figcaption>
+            </figure>
             <p class="habit">Tracker habit: <b>Take a calming break</b>.</p>
           </li>
         </ul>
@@ -578,6 +588,8 @@
           <li>Livingston, G., Huntley, J., Liu, K. Y., Costafreda, S. G., Selb&aelig;k, G., Alladi, S., Ames, D., Banerjee, S., Burns, A., Brayne, C., Fox, N. C., Ferri, C. P., Gitlin, L. N., Howard, R., Kales, H. C., Kivim&auml;ki, M., Larson, E. B., Nakasujja, N., Rockwood, K., &hellip; Mukadam, N. (2024). <a href="https://doi.org/10.1016/S0140-6736(24)01296-0">Dementia prevention, intervention, and care: 2024 report of the Lancet standing Commission</a>. <i>The Lancet, 404</i>(10452), 572&ndash;628.</li>
           <li>Lupien, S. J., McEwen, B. S., Gunnar, M. R., &amp; Heim, C. (2009). <a href="https://doi.org/10.1038/nrn2639">Effects of stress throughout the lifespan on the brain, behaviour and cognition</a>. <i>Nature Reviews Neuroscience, 10</i>(6), 434&ndash;445.</li>
           <li>Mander, B. A., Winer, J. R., &amp; Walker, M. P. (2017). <a href="https://doi.org/10.1016/j.neuron.2017.02.004">Sleep and human aging</a>. <i>Neuron, 94</i>(1), 19&ndash;36.</li>
+          <li>Qiu, P., Dong, C., Li, A., Xie, J., &amp; Wu, J. (2024). <a href="https://doi.org/10.1186/s12877-024-05511-2">Exploring the relationship of sleep duration on cognitive function among the elderly: A combined NHANES 2011&ndash;2014 and mendelian randomization analysis</a>. <i>BMC Geriatrics, 24</i>, 935.</li>
+          <li><span class="tag">[Placeholder]</span> Aamodt et al. (2025), allostatic load and dementia after stroke: full reference to be added.</li>
           <li><span class="tag">[Placeholder]</span> Substance use source: full reference to be added.</li>
         </ul>
       </section>
