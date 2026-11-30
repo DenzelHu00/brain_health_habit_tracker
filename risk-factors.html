@@ -295,7 +295,10 @@
   .group h3 { font-size: 1.2rem; font-weight: 700; }
   .group h4 { font-size: 1rem; font-weight: 700; margin-top: 22px; }
   .article p { max-width: 68ch; line-height: 1.65; }
-  .article h3 + p, .article h4 + p { margin-top: 8px; }
+  /* Spacing scale: heading -> content 16px, subheading/label -> content 12px,
+     paragraph -> paragraph or list 14px, break between groups 28px. */
+  .group h2 + :not(section) { margin-top: 16px; }
+  .group h3 + *, .group h4 + * { margin-top: 12px; }
   .article p + p { margin-top: 14px; }
   /* Placeholder: unfinished write-up sections, easy to spot and replace. */
   .placeholder {
@@ -332,7 +335,7 @@
   .share-num { font-weight: 700; font-variant-numeric: tabular-nums; font-size: 0.889rem; text-align: right; }
   .habit { color: var(--muted); font-size: 0.889rem; }
   .habit b { color: var(--ink); }
-  .actions { margin: 12px 0 0; padding-left: 1.3em; display: grid; gap: 8px; max-width: 68ch; line-height: 1.6; }
+  .actions { margin: 14px 0 0; padding-left: 1.3em; display: grid; gap: 8px; max-width: 68ch; line-height: 1.6; }
   .note { margin-top: 16px; color: var(--muted); font-size: 0.889rem; }
   .cta { margin-top: 28px; }
   .article a.btn { color: var(--on-primary); text-decoration: none; }
@@ -343,8 +346,8 @@
   .chart { margin: 4px 0; display: grid; gap: 8px; }
   .chart img { display: block; width: 100%; max-width: 480px; height: auto; padding: 8px; background: #FFFFFF; border: 2px solid var(--border); border-radius: var(--r-md); }
   .chart figcaption { color: var(--muted); font-size: 0.889rem; line-height: 1.5; max-width: 68ch; }
-  .article .sublabel { margin-top: 32px; font-weight: 700; }
-  .sublabel + .actions { margin-top: 6px; }
+  .article .sublabel { margin-top: 28px; font-weight: 700; }
+  .sublabel + .actions { margin-top: 12px; }
 
   @media (prefers-reduced-motion: reduce) {
     *, *::before, *::after { animation: none !important; transition: none !important; }

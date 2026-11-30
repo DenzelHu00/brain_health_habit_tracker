@@ -295,7 +295,10 @@
   .group h3 { font-size: 1.2rem; font-weight: 700; }
   .group h4 { font-size: 1rem; font-weight: 700; margin-top: 22px; }
   .article p { max-width: 68ch; line-height: 1.65; }
-  .article h3 + p, .article h4 + p { margin-top: 8px; }
+  /* Spacing scale: heading -> content 16px, subheading/label -> content 12px,
+     paragraph -> paragraph or list 14px, break between groups 28px. */
+  .group h2 + :not(section) { margin-top: 16px; }
+  .group h3 + *, .group h4 + * { margin-top: 12px; }
   .article p + p { margin-top: 14px; }
   /* Placeholder: unfinished write-up sections, easy to spot and replace. */
   .placeholder {
