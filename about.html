@@ -300,17 +300,23 @@
   .group h2 + :not(section) { margin-top: 16px; }
   .group h3 + *, .group h4 + * { margin-top: 12px; }
   .article p + p { margin-top: 14px; }
-  /* Placeholder: unfinished write-up sections, easy to spot and replace. */
-  .placeholder {
-    margin-top: 10px; padding: 14px 16px; border-radius: var(--r-md);
-    background: color-mix(in oklab, var(--accent) 22%, var(--bg));
-    border: 2px dashed color-mix(in oklab, var(--accent) 55%, var(--ink));
-  }
-  .placeholder strong, .tag { font-weight: 700; }
+  /* Tag: marks an unfinished reference, easy to spot and replace. */
   .tag {
     display: inline-block; text-indent: 0; padding: 0 8px; margin-right: 4px; border-radius: var(--r-pill);
+    font-weight: 700;
     background: var(--accent); color: var(--on-accent); font-size: 0.833rem;
   }
+  .lead { font-size: 1.111rem; font-weight: 700; }
+  .note { margin-top: 14px; color: var(--muted); font-size: 0.889rem; }
+  /* Normal aging vs. signs to mention to a doctor */
+  .compare-wrap { border: 2px solid var(--border); border-radius: var(--r-lg); overflow: hidden; }
+  .compare { width: 100%; border-collapse: collapse; table-layout: fixed; }
+  .compare th, .compare td { padding: 12px 14px; text-align: left; vertical-align: top; line-height: 1.5; }
+  @media (min-width: 560px) { .compare th, .compare td { padding: 14px 18px; } }
+  .compare thead th { font-weight: 700; background: var(--surface-2); }
+  .compare thead th + th { background: color-mix(in oklab, var(--accent) 32%, var(--bg)); }
+  .compare tbody tr + tr td { border-top: 1px solid var(--border); }
+  .compare th + th, .compare td + td { border-left: 1px solid var(--border); }
   .refs { list-style: none; margin: 12px 0 0; padding: 0; display: grid; gap: 14px; }
   .refs li { padding-left: 2em; text-indent: -2em; line-height: 1.6; max-width: 68ch; overflow-wrap: anywhere; }
   .back-top { margin-top: 36px; }
@@ -376,8 +382,9 @@
       <nav class="toc" aria-labelledby="tocTitle">
         <h2 id="tocTitle">On this page</h2>
         <ol>
-          <li><a href="#course-concepts">Course Concepts</a></li>
-          <li><a href="#resources">Additional Resources</a></li>
+          <li><a href="#goal">Concept, Gap, and Goal</a></li>
+          <li><a href="#normal-aging">Normal Aging or Something More?</a></li>
+          <li><a href="#course-concepts">Course Concepts and Resources</a></li>
           <li><a href="#solution">Building the Bridge</a></li>
           <li><a href="#significance">Significance and Impact</a></li>
           <li><a href="#measuring-impact">Evaluation</a></li>
@@ -387,37 +394,60 @@
     </header>
 
     <div class="group">
+      <section id="goal" aria-labelledby="h-goal">
+        <h2 id="h-goal">Concept, Gap, and Goal</h2>
+        <p class="lead">Forget why you entered the room? This is probably normal. But here&rsquo;s how you can tell, and what you can do today!</p>
+        <p>Most people picture memory loss as something that happens in your 80s, but the habits that protect your memory start in your midlife. Not all types of forgetting are the same. As we age, remembering personal events (episodic memory) tends to get a little harder, while facts we know about the world (semantic memory) still hold up well. This is normal aging, not dementia. According to a major review, about 45% of dementia cases could be prevented or delayed by tackling the 14 major risk factors, many of which show up in midlife (Livingston et al., 2024).</p>
+        <p>Our goal is to help you spot what&rsquo;s normal, find the risk factors you can change, and start at least one brain-healthy habit.</p>
+      </section>
+
+      <section id="normal-aging" aria-labelledby="h-normal-aging">
+        <h3 id="h-normal-aging">Normal Aging or Something More?</h3>
+        <div class="compare-wrap">
+          <table class="compare">
+            <caption class="visually-hidden">Memory changes in normal aging compared with signs to mention to a doctor</caption>
+            <thead>
+              <tr><th scope="col">Normal aging</th><th scope="col">Mention to a doctor</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Takes longer to learn things</td><td>Forgetting new information in minutes</td></tr>
+              <tr><td>Occasionally can&rsquo;t find a word</td><td>Repeating the same ideas or words</td></tr>
+              <tr><td>Misplacing things</td><td>Getting lost in familiar places</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="note"><em>In normal aging, connections between neurons slow down. However, Alzheimer&rsquo;s (the most common type of dementia) cuts the input of new information to the hippocampus and causes most of our information consolidation abilities to be lost (Nyberg et al., 2019).</em></p>
+      </section>
+    </div>
+
+    <div class="group">
       <h2>Research Foundation and Supporting Evidence</h2>
 
       <section id="course-concepts" aria-labelledby="h-course-concepts">
-        <h3 id="h-course-concepts">Course Concepts</h3>
-        <p class="placeholder"><strong>[Summary to be added]</strong></p>
-      </section>
-
-      <section id="resources" aria-labelledby="h-resources">
-        <h3 id="h-resources">Additional Resources</h3>
-        <p class="placeholder"><strong>[Summary to be added]</strong></p>
+        <h3 id="h-course-concepts">Course Concepts and Resources</h3>
+        <p>We draw on memory and learning, neuroplasticity, nature vs. nurture, executive functions, and social brain modules. The <i>Memory Hackers</i> documentary and the case of patient H.M. show that memory is made of separate systems, and aging can affect each one differently. The important note is that our brain stays plastic throughout life, so habits like exercise and sleep can support it, while chronic stress can harm it. Social isolation is also a recognized dementia risk factor (Livingston et al., 2024).</p>
       </section>
     </div>
 
     <div class="group">
       <section id="solution" aria-labelledby="h-solution">
         <h2 id="h-solution">Building the Bridge: Solution and Communication</h2>
-        <p class="placeholder"><strong>[Summary to be added]</strong></p>
+        <p>We pair an educational website with a habit tracker so people can be more informed on the neuroscience behind memory decline and pursue positive actions. Each of the six habits is connected to a brain mechanism, so you learn why it helps you, and not just what to do.</p>
       </section>
     </div>
 
     <div class="group">
       <section id="significance" aria-labelledby="h-significance">
         <h2 id="h-significance">Significance and Impact</h2>
-        <p class="placeholder"><strong>[Summary to be added]</strong></p>
+        <p>Most dementia resources target older adults or caregivers. We reach people in midlife, before problems appear. We help them tell normal forgetfulness from dementia and show how everyday habits shape future brain health. We expect people to worry less, understand more, and, from that, start at least one evidence-based habit.</p>
       </section>
     </div>
 
     <div class="group">
       <section id="measuring-impact" aria-labelledby="h-measuring-impact">
         <h2 id="h-measuring-impact">Evaluation and Impact Measurement</h2>
-        <p class="placeholder"><strong>[Summary to be added]</strong></p>
+        <p>A short survey before and after using the site would measure whether knowledge improved, and the tracker would show whether habits are started and sustained. Challenges include explaining neuroscience simply (we use plain language and visuals) and helping people stick with habits (we encourage starting small and sticking to a few things to pick up).</p>
+        <p>Although our approach is a self-tracker, and we cannot directly measure whether these habits distinctly shape memory, we will put our focus toward informing the people and building awareness and habits that will have definitive benefits to their brain health.</p>
       </section>
     </div>
 
