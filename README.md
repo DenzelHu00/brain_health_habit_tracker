@@ -42,7 +42,7 @@ The habits are inspired by research on brain health, including the 2024 Lancet C
 
 - `index.html`: the habit tracker (HTML, CSS, and JavaScript in one file).
 - `risk-factors.html`: the Dementia Risk Factors page.
-- `about.html`: the About This Project page with the NSCI 140 Group 31 write-up (goal, normal aging vs. warning signs, course concepts, solution, significance, evaluation, references). An unfinished reference shows as a marked placeholder.
+- `about.html`: the About This Project page with the NSCI 140 Group 31 write-up (goal, normal aging vs. warning signs, course concepts, solution, significance, evaluation, references).
 - `PRODUCT.md`: the design brief (users, purpose, personality, accessibility goals).
 
 ## Credits
